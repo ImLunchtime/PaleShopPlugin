@@ -1,0 +1,11 @@
+name: PaleShopPlugin
+version: '0.1-beta'
+main: top.tmtec.paleShopPlugin.PaleShopPlugin
+api-version: '1.21'
+prefix: PaleShop
+authors: [ ImLunchtime ]
+description: Shop with the 1.21.6+ dialogs!
+commands:
+  shop:
+    description: Open the shop dialog and buy configured items.
+    usage: /shop [confirm <itemId> [quantity]|buy <itemId> [quantity]|close]

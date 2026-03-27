@@ -1,0 +1,107 @@
+[09:04:46] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.10+7-LTS; Microsoft Microsoft-13106412) on Linux 6.18.5+kali-amd64 (amd64)
+[09:04:46] [ServerMain/INFO]: [bootstrap] Loading Leaves 1.21.8-138-master@9331167 (2025-10-18T16:10:30Z) for Minecraft 1.21.8
+[09:04:46] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[09:04:46] [ServerMain/INFO]: [PluginInitializerManager] Initialized 3 plugins
+[09:04:46] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (3):
+ - HeadDatabase (4.21.5), PaleShopPlugin (0.1-beta), ProtocolLib (5.4.1-SNAPSHOT-f606cc9)
+[09:04:49] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[09:04:51] [ServerMain/INFO]: Loaded 1407 recipes
+[09:04:51] [ServerMain/INFO]: Loaded 1520 advancements
+[09:04:51] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[09:04:51] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 234.2ms
+[09:04:51] [Server thread/INFO]: Starting minecraft server version 1.21.8
+[09:04:51] [Server thread/INFO]: Loading properties
+[09:04:51] [Server thread/INFO]: This server is running Leaves version 1.21.8-138-master@9331167 (2025-10-18T16:10:30Z) (Implementing API version 1.21.8-R0.1-SNAPSHOT)
+[09:04:51] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[09:04:51] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[09:04:51] [Server thread/INFO]: Using 4 threads for Netty based IO
+[09:04:52] [Server thread/INFO]: [MoonriseCommon] Leaves is using 8 worker threads, 1 I/O threads
+[09:04:52] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[09:04:52] [Server thread/INFO]: Default game type: SURVIVAL
+[09:04:52] [Server thread/INFO]: Generating keypair
+[09:04:52] [Server thread/INFO]: Starting Minecraft server on *:25565
+[09:04:52] [Server thread/INFO]: Using epoll channel type
+[09:04:52] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[09:04:52] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[09:04:52] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.1-SNAPSHOT-f606cc9
+[09:04:53] [Server thread/INFO]: [PaleShop] Loading server plugin PaleShopPlugin v0.1-beta
+[09:04:53] [Server thread/INFO]: [HeadDatabase] Loading server plugin HeadDatabase v4.21.5
+[09:04:53] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[09:04:53] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.1-SNAPSHOT-f606cc9
+[09:04:53] [Server thread/INFO]: Preparing level "world"
+[09:04:53] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[09:04:53] [Server thread/INFO]: Preparing spawn area: 0%
+[09:04:54] [Server thread/INFO]: Preparing spawn area: 0%
+[09:04:54] [Server thread/INFO]: Time elapsed: 811 ms
+[09:04:54] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[09:04:54] [Server thread/INFO]: Preparing spawn area: 0%
+[09:04:54] [Server thread/INFO]: Time elapsed: 103 ms
+[09:04:54] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[09:04:54] [Server thread/INFO]: Preparing spawn area: 0%
+[09:04:54] [Server thread/INFO]: Time elapsed: 50 ms
+[09:04:54] [Server thread/INFO]: [PaleShop] Enabling PaleShopPlugin v0.1-beta
+[09:04:54] [Server thread/INFO]: [HeadDatabase] Enabling HeadDatabase v4.21.5
+[09:04:55] [Server thread/INFO]: [HeadDatabase] §bUsing default §3"en_US.lang" §bcreated by §6Arcaniax
+[09:04:55] [Server thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[09:04:55] [Server thread/WARN]: [HeadDatabase] Economy was not loaded, some features will be disabled!
+[09:04:55] [Server thread/INFO]: [spark] Starting background profiler...
+[09:04:55] [Server thread/INFO]: Done preparing level "world" (2.475s)
+[09:04:55] [Server thread/INFO]: Running delayed init tasks
+[09:04:55] [Server thread/INFO]: Done (9.920s)! For help, type "help"
+[09:04:58] [Folia Async Scheduler Thread #0/INFO]: [HeadDatabase] Invalid Head found in Database: 122729
+[09:04:59] [Folia Async Scheduler Thread #0/INFO]: [HeadDatabase] Successfully loaded 91302 heads!
+[09:04:59] [Folia Async Scheduler Thread #0/INFO]: [HeadDatabase] Successfully loaded 18 featured tags!
+[09:04:59] [Folia Async Scheduler Thread #12/WARN]: [HeadDatabase] §cYou are using an outdated version!
+[09:04:59] [Folia Async Scheduler Thread #12/WARN]: [HeadDatabase] Latest version: §a4.22.2§e. You are on version: §c4.21.5§e.
+[09:04:59] [Folia Async Scheduler Thread #12/WARN]: [HeadDatabase] Update here: §bhttps://www.spigotmc.org/resources/head-database.14280/
+[09:07:08] [User Authenticator #0/INFO]: UUID of player ImLunchtime is b6c4dc3c-d877-453d-a96a-5c859edb3ac7
+[09:07:08] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [ProtocolLib]
+[09:07:08] [Server thread/INFO]: ImLunchtime joined the game
+[09:07:08] [Server thread/INFO]: ImLunchtime[/127.0.0.1:34880] logged in with entity id 63 at ([world]68.13667156883437, 101.0, -27.09452821231254)
+[09:07:12] [Server thread/INFO]: ImLunchtime issued server command: /shop
+[09:07:15] [Server thread/INFO]: ImLunchtime issued server command: /shop confirm pumpkin_for_diamond 1
+[09:07:22] [Server thread/INFO]: ImLunchtime issued server command: /shop buy pumpkin_for_diamond 2
+[09:07:25] [Server thread/INFO]: ImLunchtime issued server command: /shop
+[09:07:26] [Server thread/INFO]: ImLunchtime issued server command: /shop close
+[09:07:30] [Server thread/INFO]: ImLunchtime issued server command: /shop
+[09:07:32] [Server thread/INFO]: ImLunchtime issued server command: /shop confirm steak_for_emerald 1
+[09:07:33] [Server thread/INFO]: ImLunchtime issued server command: /shop buy steak_for_emerald 1
+[09:07:33] [Server thread/INFO]: ImLunchtime issued server command: /shop close
+[09:07:37] [Server thread/INFO]: ImLunchtime lost connection: Disconnected
+[09:07:37] [Server thread/INFO]: ImLunchtime left the game
+[09:07:43] [Server thread/INFO]: Stopping the server
+[09:07:43] [Server thread/INFO]: Stopping server
+[09:07:43] [Server thread/INFO]: [HeadDatabase] Disabling HeadDatabase v4.21.5
+[09:07:43] [Server thread/INFO]: [PaleShop] Disabling PaleShopPlugin v0.1-beta
+[09:07:43] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.4.1-SNAPSHOT-f606cc9
+[09:07:43] [Server thread/INFO]: Saving players
+[09:07:43] [Server thread/INFO]: Saving worlds
+[09:07:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saved 650 block chunks, 650 entity chunks, 0 poi chunks in world 'world' in 0.36s
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[09:07:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saved 49 block chunks, 49 entity chunks, 0 poi chunks in world 'world_nether' in 0.01s
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[09:07:43] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Saved 49 block chunks, 49 entity chunks, 0 poi chunks in world 'world_the_end' in 0.01s
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[09:07:43] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[09:07:43] [Server thread/INFO]: ThreadedChunkStorage (world): All chunks are saved
+[09:07:43] [Server thread/INFO]: ThreadedChunkStorage (DIM-1): All chunks are saved
+[09:07:43] [Server thread/INFO]: ThreadedChunkStorage (DIM1): All chunks are saved
+[09:07:43] [Server thread/INFO]: ThreadedChunkStorage: All dimensions are saved
+[09:07:43] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[09:07:43] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[09:07:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[09:07:43] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

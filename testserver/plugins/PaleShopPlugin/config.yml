@@ -1,0 +1,25 @@
+dialog:
+  title: "Pale Shop"
+  external-title: "PaleShopPlugin"
+
+shop-items:
+  pumpkin_for_diamond:
+    display-name: "南瓜"
+    cost:
+      material: DIAMOND
+      amount: 10
+    reward:
+      material: PUMPKIN
+      amount: 64
+    limit:
+      hours: 12
+      max: 3
+
+  steak_for_emerald:
+    display-name: "牛排"
+    cost:
+      material: DIAMOND
+      amount: 4
+    reward:
+      material: COOKED_BEEF
+      amount: 32
